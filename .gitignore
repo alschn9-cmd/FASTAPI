@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+
+# Виртуальное окружение
+venv/
+.venv/
+
+# Переменные окружения
+.env
+
+# Логи
+*.log
+
+# Сгенерированные документы
+output/
+generated/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
